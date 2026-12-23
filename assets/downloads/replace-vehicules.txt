@@ -1,0 +1,16 @@
+BY AZYROX LEAK — REPLACE VÉHICULES · ÉDITION URBAINE
+======================================================
+
+Ressource de démonstration — FiveM.
+
+Contenu
+- Une sélection de véhicules civils remplacés.
+- Des livrées discrètes et cohérentes.
+- Les fichiers de streaming prêts à l’emploi.
+
+Installation
+1. Copiez les fichiers dans stream/.
+2. Vérifiez les noms de modèles dans vehicles.meta.
+3. Redémarrez votre serveur.
+
+— By Azyrox Leak

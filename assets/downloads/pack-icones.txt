@@ -1,0 +1,16 @@
+BY AZYROX LEAK — PACK D’ICÔNES MINIMALISTES
+===========================================
+
+Ressource de démonstration — FiveM.
+
+Contenu
+- 48 icônes fines au format SVG.
+- Trois graisses de trait pour les menus et notifications.
+- Une planche de prévisualisation sombre.
+
+Installation
+1. Décompressez l’archive dans votre dossier de développement.
+2. Importez les fichiers SVG dans votre interface.
+3. Conservez la couleur blanche et adaptez l’opacité selon le fond.
+
+— By Azyrox Leak

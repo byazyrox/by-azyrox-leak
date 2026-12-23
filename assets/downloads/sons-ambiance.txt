@@ -1,0 +1,16 @@
+BY AZYROX LEAK — PACK SONS · AMBIANCE NOCTURNE
+================================================
+
+Ressource de démonstration — FiveM.
+
+Contenu
+- Des nappes sonores pour les rues et les intérieurs.
+- Des effets d’ambiance légers et non intrusifs.
+- Des fichiers audio normalisés.
+
+Installation
+1. Copiez le dossier dans resources/.
+2. Ajoutez « ensure azyrox-sons » dans server.cfg.
+3. Ajustez le volume dans la configuration fournie.
+
+— By Azyrox Leak

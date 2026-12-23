@@ -1,0 +1,17 @@
+BY AZYROX LEAK — INTERFACE AZYROX · HUD SOMBRE
+================================================
+
+Ressource de démonstration — FiveM.
+
+Contenu
+- Un HUD sombre et minimaliste (santé, armure, faim, soif).
+- Une palette neutre pensée pour les serveurs RP.
+- Un exemple de configuration dans fxmanifest.lua.
+
+Installation
+1. Placez le dossier dans resources/.
+2. Ajoutez « ensure azyrox-hud » dans server.cfg.
+3. Adaptez les couleurs dans config.lua.
+
+Bon jeu sur votre serveur !
+— By Azyrox Leak

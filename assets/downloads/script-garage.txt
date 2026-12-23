@@ -1,0 +1,16 @@
+BY AZYROX LEAK — SCRIPT DE GARAGE · INTERFACE ÉPURÉE
+======================================================
+
+Ressource de démonstration — FiveM.
+
+Contenu
+- Une base de script de garage claire et légère.
+- Une interface sombre, lisible et responsive.
+- Des événements serveur et client séparés.
+
+Installation
+1. Placez le dossier dans resources/.
+2. Ajoutez « ensure azyrox-garage » dans server.cfg.
+3. Configurez les points de garage dans config.lua.
+
+— By Azyrox Leak

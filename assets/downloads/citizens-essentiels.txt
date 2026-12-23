@@ -1,0 +1,16 @@
+BY AZYROX LEAK — CITIZENS · COLLECTION ESSENTIELS
+==================================================
+
+Ressource de démonstration — FiveM.
+
+Contenu
+- Plusieurs tenues et apparences pour personnages.
+- Des combinaisons adaptées aux serveurs RP.
+- Une liste des identifiants de vêtements.
+
+Installation
+1. Placez le dossier dans resources/.
+2. Déclarez la ressource dans server.cfg.
+3. Utilisez votre menu de personnalisation habituel.
+
+— By Azyrox Leak

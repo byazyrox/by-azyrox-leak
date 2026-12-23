@@ -1,0 +1,16 @@
+BY AZYROX LEAK — PACK DE BERLINES · LIGNES SOBRES
+===================================================
+
+Ressource de démonstration — FiveM.
+
+Contenu
+- Une sélection de berlines aux lignes nettes.
+- Des livrées sombres prêtes à l’emploi.
+- Les métadonnées de véhicules incluses.
+
+Installation
+1. Copiez les fichiers dans stream/.
+2. Ajoutez les entrées nécessaires dans vehicles.meta.
+3. Redémarrez le serveur et vérifiez les modèles.
+
+— By Azyrox Leak

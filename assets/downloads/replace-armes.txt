@@ -1,0 +1,16 @@
+BY AZYROX LEAK — REPLACE ARMES · SÉRIE NOIRE
+=============================================
+
+Ressource de démonstration — FiveM.
+
+Contenu
+- Des finishes sobres pour les armes d’origine.
+- Des textures haute définition, sans effets excessifs.
+- Un fichier de correspondance des modèles.
+
+Installation
+1. Copiez le contenu du pack dans stream/.
+2. Ajoutez le dossier à votre resource FiveM.
+3. Redémarrez le serveur et videz le cache si nécessaire.
+
+— By Azyrox Leak
