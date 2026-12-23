@@ -33,4 +33,4 @@ Les catégories, ressources, compteurs et fichiers ajoutés depuis l’administr
 
 ## Déploiement
 
-Le workflow GitHub Actions `.github/workflows/pages.yml` publie automatiquement le site sur GitHub Pages à chaque push sur `main`.
+Le site est prêt pour GitHub Pages, sans étape de build. Dans les réglages du dépôt, ouvrir **Settings → Pages**, choisir **Deploy from a branch**, puis la branche **main** et le dossier **/ (root)**, et enregistrer. Le site est ensuite publié à l’adresse `https://byazyrox.github.io/by-azyrox-leak/`.
